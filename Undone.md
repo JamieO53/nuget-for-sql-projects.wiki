@@ -1,0 +1,11 @@
+[Return to Home page](https://github.com/JamieO53/nuget-for-sql-projects/wiki)
+
+## Things still to be done
+
+- Configuration
+
+    A configuration file is needed. This will hold things like the address and key of the local NuGet server.
+
+- Parametrised creation of new SQL projects
+
+    There is a template for NuGettable SQL project solutions. There is a lot of tedious stuff to be done when setting up such a project, much of which can be automated. I envisage the use of an XML configuration. This is a simplified version of the configuration used by us in our legacy CI process which contains a lot of irrelevant stuff.
