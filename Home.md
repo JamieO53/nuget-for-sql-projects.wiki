@@ -10,5 +10,5 @@ These restrictions are because to the developer's ignorance and because he has b
 - [Setup](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Setup)
 - [Configuration](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Config)
 
-
+[Things to be done](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Undone)
 
