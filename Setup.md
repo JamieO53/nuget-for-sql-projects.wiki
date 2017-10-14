@@ -16,3 +16,9 @@
 - PowerShell 5.1
 
     This comes standard with Windows 10. On older versions of Windows it can be upgraded by installing [Windows Management Framework (WMF) 5.2](https://www.microsoft.com/en-us/download/details.aspx?id=54616).
+
+    The Powershell Execution Policy must be set to allow local scripts to run. The following must be done for both **Windows PowerShell** and **Windows PowerShell (x86)**. The latter because Visual Studio is a 32-bit application.
+
+    + Open the PowerShell console as Administrator
+
+    + Execute "Get-ExecutionPolicy"
