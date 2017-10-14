@@ -9,9 +9,13 @@
 
 - Visual Studio Extensions
 
-    PowerShell Tools: PowerShell projects are used to structure the project tools.
+    + PowerShell Tools
 
-    SQL Server Data Tools (SSDT): That is what this project is all about. They can be downloaded [here](https://docs.microsoft.com/en-us/sql/ssdt/download-sql-server-data-tools-ssdt).
+        PowerShell projects are used to structure the project tools.
+
+    + SQL Server Data Tools (SSDT)
+
+        That is what this project is all about. They can be downloaded [here](https://docs.microsoft.com/en-us/sql/ssdt/download-sql-server-data-tools-ssdt).
 
 - PowerShell 5.1
 
