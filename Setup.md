@@ -24,7 +24,7 @@
     The Powershell Execution Policy must be set to allow local scripts to run. The following must be done for both **Windows PowerShell** and **Windows PowerShell (x86)**. The latter because Visual Studio is a 32-bit application.
 
     + Open the PowerShell console as Administrator
-    + Execute "Get-ExecutionPolicy"
-    * If it is Restricted or AllSigned, Execute "Set-ExecutionPolicy RemoteSigned"
+    + Execute `Get-ExecutionPolicy`
+    * If it is Restricted or AllSigned, Execute `Set-ExecutionPolicy RemoteSigned`
 
-    If your company's policy does not allow this, you will need to sign the executable scripts.
+    If your company's policy does not allow this, you will need to sign the executable scripts yourself.
