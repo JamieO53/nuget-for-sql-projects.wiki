@@ -7,7 +7,7 @@ This project will only work on Windows.
 These restrictions are because to the developer's ignorance and because he has better ways of using his time. If you want to help fix these and any other deficiencies please talk to me.
 
 **Actions**
-- [Setup](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Setup)
+- [Developer Setup](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Developer-Setup)
 - [Configuration](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Config)
 
 [Things to be done](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Undone)
