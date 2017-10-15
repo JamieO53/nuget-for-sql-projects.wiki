@@ -9,3 +9,14 @@
 - Parametrised creation of new SQL projects
 
     There is a template for NuGettable SQL project solutions. There is a lot of tedious stuff to be done when setting up such a project, much of which can be automated. I envisage the use of an XML configuration. This is a simplified version of the configuration used by us in our legacy CI process which contains a lot of irrelevant stuff.
+
+- Installer
+
+    An installer for developers who will not be working on this project.
+
+    There is design work to be done to decide exactly how this is to be achieved. Some issues are:
+
+    + Configuration
+    + Data and Script locations
+    + Check for newer versions
+    + License
