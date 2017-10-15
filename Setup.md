@@ -28,3 +28,11 @@
     * If it is Restricted or AllSigned, Execute `Set-ExecutionPolicy RemoteSigned`
 
     If your company's policy does not allow this, you will need to sign the executable scripts yourself.
+
+- GitHub
+    + Git
+        Install [Git for Windows](https://git-scm.com/download/win)
+    + GitHub
+        Install [GitHub desktop](https://desktop.github.com/)
+    + TortoiseGit
+        Install [TortoiseGit](https://tortoisegit.org/download/)
