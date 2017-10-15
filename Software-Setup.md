@@ -1,4 +1,4 @@
-[Return to Setup page](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Setup)
+[Return to Developer Setup page](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Setup-Developer)
 ## Software Setup
 
 - Visual Studio 2017
