@@ -3,7 +3,7 @@
 
 **Prerequisites**
 
-Install [this software](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Software-Setup.html)
+Install [this software](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Software-Setup)
 
 
 
