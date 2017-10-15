@@ -25,7 +25,7 @@
 
     + Open the PowerShell console as Administrator
     + Execute `Get-ExecutionPolicy`
-    * If it is Restricted or AllSigned, Execute `Set-ExecutionPolicy RemoteSigned`
+    * If it is _Restricted_ or _AllSigned_, Execute `Set-ExecutionPolicy RemoteSigned`
 
     If your company's policy does not allow this, you will need to sign the executable scripts yourself.
 
