@@ -10,5 +10,9 @@ These restrictions are because to the developer's ignorance and because he has b
 - [Developer Setup](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Developer-Setup)
 - [Configuration](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Config)
 
-[Things to be done](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Undone)
+**Code specifics**
+- [NugetShared](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Spec-NugetShared)
+- [NugetDbPacker](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Spec-NugetDbPacker)
+- [DbSolutionBuilder](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Spec-DbSolutionBuilder)
 
+[Things to be done](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Undone)
