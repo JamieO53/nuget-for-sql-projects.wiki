@@ -31,3 +31,8 @@
     + Obtain certificate
         * The private key will be retained by me
     + The public key and any other relevant information will be kept in the default configuration file
+
+- Error handling
+
+    + Add logging
+    + Add error handling
