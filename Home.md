@@ -15,6 +15,7 @@ These restrictions are because to the developer's ignorance and because he has b
 - [Configuration](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Config)
 - [Build](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Build)
 - [Testing](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Testing)
+- [Publish to local NuGet server](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Publish)
 
 **Code specifics**
 - [Solution](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Spec-Solution)
