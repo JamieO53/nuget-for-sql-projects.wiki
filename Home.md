@@ -9,6 +9,7 @@ These restrictions are because to the developer's ignorance and because he has b
 **Architecture**
 - [PowerShell Projects](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Arch-PowerShell)
 - [SQL Solutions](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Arch-SQL)
+
 **Actions**
 - [Developer Setup](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Developer-Setup)
 - [Configuration](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Config)
