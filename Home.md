@@ -6,9 +6,14 @@ This project will only work on Windows.
 
 These restrictions are because to the developer's ignorance and because he has better ways of using his time. If you want to help fix these and any other deficiencies please talk to me.
 
+**Architecture**
+- [PowerShell Projects](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Arch-PowerShell)
+- [SQL Solutions](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Arch-SQL)
 **Actions**
 - [Developer Setup](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Developer-Setup)
 - [Configuration](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Config)
+- [Build](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Build)
+- [Testing](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Testing)
 
 **Code specifics**
 - [Solution](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Spec-Solution)
