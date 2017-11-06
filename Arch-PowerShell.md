@@ -3,7 +3,7 @@
 
 I make use of Adam Driscoll's [poshtools](https://github.com/adamdriscoll/poshtools) PowerShell Tools for Visual Studio. I will endeavor to keep this project up to date with the latest version of Visual Studio. I do so in a non-standard manner because this is a fairly substantial PowerShell application.
 
-I keep each function in a separate script in a Scripts folder, next to the Tests folder. I have a simple Build script that copies all the functions into the project's .psm1 file. The project's tests run against this module file.
+I keep each function in a separate script in a Scripts folder, next to the Tests folder. I have a simple Build script that copies all the functions into the project's .psm1 file. The project's tests run against this module file. I prefer to keep functions and other PowerShell object in individual files to simplify editing, and to allow each object to be controlled individually in source control.
 
 The `NuGetShared` project contains common code that can be used by the `NuGetDbPacker` and `DbSolutionBuilder` projects. Each of those projects' .psm1 file imports the `NuGetShared`module. The `Build` script copies the project's module files into its bin folder together with the `NuGetShared` module files. The `NuGetShared` `Build` script copies its modules into the other projects' `bin` folders.
 
