@@ -26,6 +26,12 @@
 
             Use `Import-Module` to import NuGetShared
 
+            `Import-Module .\NugetShared\bin\Debug\NuGetShared\NuGetShared.psm1`
+
         * When testing other projects
 
-            Use `Import-Module` to import NuGetShared first then the module being tested 
+            Use `Import-Module` to import NuGetShared first then the module being tested
+
+            `Import-Module .\NugetShared\bin\Debug\NuGetShared\NuGetShared.psd1`
+
+            `Import-Module .\DbSolutionBuilder\bin\Debug\DbSolutionBuilder\DbSolutionBuilder.psm1`
