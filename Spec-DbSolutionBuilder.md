@@ -31,7 +31,7 @@ This module contains functionality for creating new DbSolutions
 
 Test and Test Extension databases will not be pushed to the local NuGet server.
 
-** Database Project Names**
+**Database Project Names**
 
 All projects have a two part name, the first part being the solution name. For Base projects, the second part is the name of the Base database. For Extension projects, it is the name of the Base database being extended. For Feature projects it is the feature name. Test and Test Extension databases have arbitrary names.
 
