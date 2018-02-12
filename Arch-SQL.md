@@ -5,6 +5,10 @@ A SQL Solution consists of
 
 * One or more SQL Server projects
 
+    Projects to be packaged and sent to the local NuGet server require the <project name>.nuget.config file controlling the packaging.
+
+    Projects that are to be deployed at build time require the <project name>.publish.xml file controlling the default deployment.
+
 * A dummy .NET Standard C# project for NuGet dependencies on other SQL solutions
 
 * A .nuspec file containing the settings for creating NuGet packages
