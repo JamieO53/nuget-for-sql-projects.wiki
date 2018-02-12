@@ -9,6 +9,8 @@ A SQL Solution consists of
 
     Projects that are to be deployed at build time require the <project name>.publish.xml file controlling the default deployment.
 
+    Files being included in the NuGet package are output to the project's Database folder, which is cleared by the build.
+
 * A dummy .NET Standard C# project for NuGet dependencies on other SQL solutions
 
 * PowerShell scripts to make the NuGet packaging work
