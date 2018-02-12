@@ -11,8 +11,6 @@ A SQL Solution consists of
 
 * A dummy .NET Standard C# project for NuGet dependencies on other SQL solutions
 
-* A .nuspec file containing the settings for creating NuGet packages
-
 * PowerShell scripts to make the NuGet packaging work
 
     + The PackageTools folder
