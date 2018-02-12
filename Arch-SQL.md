@@ -29,6 +29,18 @@ A SQL Solution consists of
 
             Creates the NuGet packages for the databases, and pushes them to the local NuGet server. This requires the .nuget.config file in the project folder. The config file contains the major and minor version numbers of the NuGet package, and the build number is calculated from source control commits.
 
+        - Invoke-PreBuildEvent.ps1
+
+            This script is executed by default before each database project is built. It clears the output folder.
+
+        - Invoke-PostBuildEvent.ps1
+
+            This script is executed by default after each database project is built. It prepares the files to be packaged by NuGet.
+
     + The PowerShell folder
 
         PS modules with functions used by the utility scripts
+
+    + The Database folder
+
+        This contains the referenced .dacpac, CLR assemblies, and pre- and post-processing scripts for deploying the databases.
