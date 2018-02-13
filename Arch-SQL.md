@@ -43,6 +43,6 @@ A SQL Solution consists of
 
         PS modules with functions used by the utility scripts
 
-    + The Database folder
+* The Database folder
 
-        This contains the referenced .dacpac, CLR assemblies, and pre- and post-processing scripts for deploying the databases.
+    This contains the referenced .dacpac, CLR assemblies, and pre- and post-processing scripts for deploying the databases.
