@@ -14,16 +14,11 @@ A template is provided for a PowerShell script to set up Database Solution. A [s
 * Execute the script
 * The _tools folder_ should look like this:
 
-`    -VSTS Setup`
-
-        `+PackageTools`
-
-        `+PowerShell`
-
-        `DbTemplate.xml`
-
-        `New-CiDbProject.ps1`
-
-        `NuGetDbToolsInstall.ps1`
+`    -VSTS Setup
+        +PackageTools
+        +PowerShell
+        DbTemplate.xml
+        New-CiDbProject.ps1
+        NuGetDbToolsInstall.ps1`
 
 
