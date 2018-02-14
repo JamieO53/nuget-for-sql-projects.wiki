@@ -2,4 +2,13 @@
 ## Database Solution Tool Setup
 
 **Preparation by System Developer**
+Navigate to the **nuget-for-sql-projects\NugetDbToolsPackageTools.Builder.Db** folder and copy **NuGetDbToolsInstall.Template.ps1** as **NuGetDbToolsInstall.ps1**. Open it in an editor, and set the custom values:
+
+    $nugetSource = '<<<<URI of local NuGet server>>>>'
+    $nugetApiKey = '<<<<ApiKey of local NuGet server>>>>'
+    $defaultLocation = '<<<<Default solution location on developer PC>>>>'
+    $sampleSolutionName = '<<<<An example solution name>>>>'
+    $sampleDatabaseName = '<<<<An example database name>>>>'
+    $sampleDependencyId = '<<<<An example database reference in the form solutionName.databaseName>>>>'
+
 
