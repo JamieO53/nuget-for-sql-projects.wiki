@@ -2,6 +2,9 @@
 ## Database Solution Tool Setup
 
 **Preparation by System Developer**
+
+A template is provided for a PowerShell script to set up Database Solution. A [script based on the template](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Database-Solution-Tool_Configuration) needs to be put on the Intranet for developers to download.
+
 Navigate to the `nuget-for-sql-projects\NugetDbToolsPackageTools.Builder.Db` folder and copy `NuGetDbToolsInstall.Template.ps1` as `NuGetDbToolsInstall.ps1`. Open it in an editor, and set the custom values:
 
     $nugetSource = '<<<<URI of local NuGet server>>>>'
@@ -35,3 +38,4 @@ Navigate to the `nuget-for-sql-projects\NugetDbToolsPackageTools.Builder.Db` fol
 
     A database referenced by the illustrative solution database in the form `solutionName.databaseName`.
 
+Save the file in the Intranet where developers can access it.
