@@ -17,4 +17,21 @@ Navigate to the `nuget-for-sql-projects\NugetDbToolsPackageTools.Builder.Db` fol
 
 * $nugetApiKey
 
-    The ApiKey of the local NuGet server. Leave the string empty if developers are not allowed to publish NuGet packages directly. In that event, the ApiKey needs to be set in the build server configuration found at `%appdata%\JamieO53\NugetDbTools\NugetDbTools.config`.
+    The ApiKey of the local NuGet server. Leave the string empty if developers are not allowed to publish NuGet packages directly. In that event, the ApiKey needs to be set in the build server configuration found at `%appdata%\JamieO53\NugetDbTools\NugetDbTools.config` under the build login.
+
+* $defaultLocation
+
+    The default location for developer PC Visual Studio solutions, e.g. `C:\Dev`.
+
+* $sampleSolutionName
+
+    An illustrative solution name familiar to developers.
+
+* $sampleDatabaseName
+
+    The name of the database belonging to the illustrative solution.
+
+* $sampleDependencyId
+
+    A database referenced by the illustrative solution database in the form `solutionName.databaseName`.
+
