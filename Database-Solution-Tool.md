@@ -13,3 +13,6 @@ Navigate to the `nuget-for-sql-projects\NugetDbToolsPackageTools.Builder.Db` fol
 
 * $nugetSource
     The URL of the local NuGet server, e.g. `http://localserv:808/NugetServer/nuget`, or a URI, e.g. `\\localserv\nuget`
+
+* $nugetApiKey
+    The ApiKey of the local NuGet server. Leave the string empty if developers are not allowed to publish NuGet packages directly. In that event, the ApiKey needs to be set in the build server configuration found at `%appdata%\JamieO53\NugetDbTools\NugetDbTools.config`.
