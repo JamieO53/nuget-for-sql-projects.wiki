@@ -12,4 +12,4 @@ Navigate to the `nuget-for-sql-projects\NugetDbToolsPackageTools.Builder.Db` fol
     $sampleDependencyId = '<<<<An example database reference in the form solutionName.databaseName>>>>'
 
 * $nugetSource
-    The URL of the local NuGet server, e.g. `http://localserv:808/NugetServer/nuget`, or a URI, e.g. \\localserv\nuget
+    The URL of the local NuGet server, e.g. `http://localserv:808/NugetServer/nuget`, or a URI, e.g. `\\localserv\nuget`
