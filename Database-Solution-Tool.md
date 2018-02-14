@@ -14,16 +14,16 @@ A template is provided for a PowerShell script to set up Database Solution. A [s
 * Execute the script
 * The _tools folder_ should look like this:
 
-`    -VSTS Setup
-        +PackageTools
-        +PowerShell
-        DbTemplate.xml
-        New-CiDbProject.ps1
-        NuGetDbToolsInstall.ps1`
+`    -VSTS Setup`
 
-    + Open **Windows PowerShell**
-    + Navigate to the _tools folder_
-    + Execute the script
-        ![Execute the script](http://portal/Technology/Wiki%20Images/nCI/NuGet%20DB%20Execute%20DB%20Solution%20tool%20install%20script.PNG)
+        `+PackageTools`
+
+        `+PowerShell`
+
+        `DbTemplate.xml`
+
+        `New-CiDbProject.ps1`
+
+        `NuGetDbToolsInstall.ps1`
 
 
