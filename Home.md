@@ -10,7 +10,15 @@ These restrictions are because to the developer's ignorance and because he has b
 - [PowerShell Projects](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Arch-PowerShell)
 - [SQL Solutions](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Arch-SQL)
 
-**Actions**
+**Application Developer Actions**
+
+    This action documentation is intended for application developers using NuGet packaging for their application development. Some customization will be required for the local environment.
+
+- [Creating new NuGet Database Solutions]((https://github.com/JamieO53/nuget-for-sql-projects/wiki/Create-NuGet-DB-Solution))
+
+**System Developer Actions**
+
+    These actions are for the system developer installing and customizing this system to his company's requirements.
 - [Developer Setup](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Developer-Setup)
 - [Configuration](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Config)
 - [Build](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Build)
