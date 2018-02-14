@@ -14,7 +14,7 @@ These restrictions are because to the developer's ignorance and because he has b
 
 This action documentation is intended for application developers using NuGet packaging for their application development. Some customization will be required for the local environment.
 
-- [Creating new NuGet Database Solutions]((https://github.com/JamieO53/nuget-for-sql-projects/wiki/Create-NuGet-DB-Solution))
+- [Creating new NuGet Database Solutions](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Create-NuGet-DB-Solution)
 
 **System Developer Actions**
 
