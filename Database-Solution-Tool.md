@@ -27,7 +27,7 @@ In this example, we are going to create the `Batch` solution with database `Batc
 ```xml
 <dbSolution>
     <parameters>
-        <location>C:\\Dev </location>
+        <location>C:\\Dev</location>
         <name>FredSys</name>
     </parameters>
     <databases>
@@ -38,5 +38,21 @@ In this example, we are going to create the `Batch` solution with database `Batc
     </dependencies>
 </dbSolution>
 ```
+
+```xml
+<dbSolution>
+    <parameters>
+        <location>C:\\Dev</location>
+        <name>Batch</name>
+    </parameters>
+    <databases>
+        <database dbName="Batching"/>
+    </databases>
+    <dependencies>
+        <dependency id="BackOfficeAudit.Logging"/>
+    </dependencies>
+</dbSolution>
+```
+
 
 
