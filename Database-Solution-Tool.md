@@ -16,11 +16,3 @@ A template is provided for a PowerShell script to set up Database Solution. A [s
 The _tools folder_ should look like this:
 ![Tool installed](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/NuGet%20DB%20Installed%20DB%20Solution%20tool%20install%20script.PNG)
 
-    -VSTS Setup
-        +PackageTools
-        +PowerShell
-        DbTemplate.xml
-        New-CiDbProject.ps1
-        NuGetDbToolsInstall.ps1
-
-
