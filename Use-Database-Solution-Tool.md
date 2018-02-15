@@ -1,3 +1,6 @@
+[Return to Create DB Solution](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Create-NuGet-DB-Solution)
+## Use Database Solution Tool
+
 **Creating a new Database Solution**
 
 In this example, we are going to create the `Batch` solution with database `Batching` and a single dependency `BackOfficeStateManager.StateManager`. Our solutions all live in the `C:\Dev` folder.
