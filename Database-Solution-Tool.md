@@ -24,7 +24,7 @@ In this example, we are going to create the `Batch` solution with database `Batc
 * Copy DbTemplate.xml as Batch.xml
 * Open Batch.xml in an editor
 
-    We start with:
+We start with:
 
 ```xml
 <dbSolution>
@@ -41,7 +41,7 @@ In this example, we are going to create the `Batch` solution with database `Batc
 </dbSolution>
 ```
 
-    which we change to:
+which we change to:
 
 ```xml
 <dbSolution>
