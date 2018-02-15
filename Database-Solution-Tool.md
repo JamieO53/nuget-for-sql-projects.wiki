@@ -59,9 +59,11 @@ which we change to:
 ```
 
 * Save Batch.xml
-* Execute New-CiDbProject in the _tools folder_
+* Open Execute New-CiDbProject in the _tools folder_
 
-    .\New-CiDbProject.ps1 .\Batch.xml
+```PowerShell
+.\New-CiDbProject.ps1 .\Batch.xml
+```
 
 
 
