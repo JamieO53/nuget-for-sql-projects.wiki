@@ -26,16 +26,16 @@ In this example, we are going to create the `Batch` solution with database `Batc
 
 ```xml
 <dbSolution>
-   <parameters>
-       <location>C:\\Dev </location>
-       <name>FredSys</name>
-   </parameters>
-   <databases>
-       <database dbName="Fred"/>
-   </databases>
-   <dependencies>
-       <dependency id="LucySys.Lucy"/>
-   </dependencies>
+    <parameters>
+        <location>C:\\Dev </location>
+        <name>FredSys</name>
+    </parameters>
+    <databases>
+        <database dbName="Fred"/>
+    </databases>
+    <dependencies>
+        <dependency id="LucySys.Lucy"/>
+    </dependencies>
 </dbSolution>
 ```
 
