@@ -28,7 +28,7 @@ In this example, we are going to create the `Batch` solution with database `Batc
 <dbSolution>
     <parameters>
         <location>C:\\Dev</location>
-        <name>FredSys</name>
+        <name>**FredSys**</name>
     </parameters>
     <databases>
         <database dbName="Fred"/>
