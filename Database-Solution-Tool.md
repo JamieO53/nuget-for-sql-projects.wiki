@@ -58,5 +58,10 @@ which we change to:
 </dbSolution>
 ```
 
+* Save Batch.xml
+* Execute New-CiDbProject in the _tools folder_
+
+    .\New-CiDbProject.ps1 .\Batch.xml
+
 
 
