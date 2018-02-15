@@ -24,18 +24,19 @@ In this example, we are going to create the `Batch` solution with database `Batc
 * Copy DbTemplate.xml as Batch.xml
 * Open Batch.xml in an editor
 
->   \<dbSolution\>
->       \<parameters\>
->           \<location\>C:\\Dev \</location\>
->           \<name\>FredSys\</name\>
->       \</parameters\>
->       \<databases\>
->           \<database dbName="Fred"/\>
->       \</databases\>
->       \<dependencies\>
->           \<dependency id="LucySys.Lucy"/\>
->       \</dependencies\>
->   \</dbSolution\>
-
+```xml
+<dbSolution>
+   <parameters>
+       <location>C:\\Dev </location>
+       <name>FredSys</name>
+   </parameters>
+   <databases>
+       <database dbName="Fred"/>
+   </databases>
+   <dependencies>
+       <dependency id="LucySys.Lucy"/>
+   </dependencies>
+</dbSolution>
+```
 
 
