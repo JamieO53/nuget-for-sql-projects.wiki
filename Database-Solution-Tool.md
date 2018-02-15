@@ -59,6 +59,7 @@ which we change to:
 ```
 
 * Save Batch.xml
+* Ensure that `C:Dev\Batch` does not exist. Delete or rename it before proceeding 
 * Open a PowerShell console in the _tools folder_ and execute New-CiDbProject 
 
 ```PowerShell
