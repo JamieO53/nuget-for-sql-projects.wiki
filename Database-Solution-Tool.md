@@ -16,3 +16,24 @@ A template is provided for a PowerShell script to set up Database Solution. A [s
 The _tools folder_ should look like this:
 ![Tool installed](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/NuGet%20DB%20Installed%20DB%20Solution%20tool%20install%20script.PNG)
 
+**Creating a new Database Solution**
+
+In this example, we are going to create the `Batch` solution with database `Batching` and a single dependency `BackOfficeStateManager.StateManager`. Our solutions all live in the `C:\Dev` folder.
+
+* Navigate to the _tools folder_
+* Copy DbTemplate.xml as Batch.xml
+* Open Batch.xml in an editor
+
+	<dbSolution>
+		<parameters>
+			<location>C:\Dev</location>
+			<name>FredSys</name>
+		</parameters>
+		<databases>
+			<database dbName="Fred"/>
+		</databases>
+		<dependencies>
+			<dependency id="LucySys.Lucy"/>
+		</dependencies>
+	</dbSolution>
+
