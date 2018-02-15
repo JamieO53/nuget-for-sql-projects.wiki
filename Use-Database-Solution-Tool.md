@@ -14,7 +14,7 @@ We start with:
 ```xml
 <dbSolution>
     <parameters>
-        <location>C:\\Dev</location>
+        <location>C:\Dev</location>
         <name>FredSys</name>
     </parameters>
     <databases>
@@ -31,7 +31,7 @@ which we change to:
 ```xml
 <dbSolution>
     <parameters>
-        <location>C:\\Dev</location>
+        <location>C:\Dev</location>
         <name>Batch</name>
     </parameters>
     <databases>
