@@ -25,16 +25,16 @@ In this example, we are going to create the `Batch` solution with database `Batc
 * Open Batch.xml in an editor
 
     <dbSolution>
-    	<parameters>
-    		<location>$defaultLocation</location>
-    		<name>$sampleSolutionName</name>
-    	</parameters>
-    	<databases>
-            <database dbName=`"$sampleDatabaseName`"/>
-    	</databases>
-    	<dependencies>
-            <dependency id=`"$sampleDependencyId`"/>
-    	</dependencies>
+    <parameters>
+    <location>$defaultLocation</location>
+    <name>$sampleSolutionName</name>
+    </parameters>
+    <databases>
+    <database dbName=`"$sampleDatabaseName`"/>
+    </databases>
+    <dependencies>
+    <dependency id=`"$sampleDependencyId`"/>
+    </dependencies>
     </dbSolution>
 
 
