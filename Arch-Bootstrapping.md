@@ -24,3 +24,19 @@ $sampleDependencyId = '<<<<An example database reference in the form solutionNam
 
 function Set-NuGetConfig {
 ```
+
+The result will be something like this:
+
+```PowerShell
+param (
+    [string]$path='.'
+)
+$nugetSource = 'http://localNuget:808/NugetServer/nuge'
+$nugetApiKey = 'tOPsECRET'
+$defaultLocation = 'C:\Dev'
+$sampleSolutionName = 'SampleSolution'
+$sampleDatabaseName = 'SampleDB'
+$sampleDependencyId = 'RootSolution.RootDB'
+
+function Set-NuGetConfig {
+```
