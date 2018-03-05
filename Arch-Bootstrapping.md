@@ -31,7 +31,7 @@ The result will be something like this:
 param (
     [string]$path='.'
 )
-$nugetSource = 'http://localNuget:808/NugetServer/nuge'
+$nugetSource = 'http://localNuget:808/NugetServer/nuget'
 $nugetApiKey = 'tOPsECRET'
 $defaultLocation = 'C:\Dev'
 $sampleSolutionName = 'SampleSolution'
@@ -40,3 +40,7 @@ $sampleDependencyId = 'RootSolution.RootDB'
 
 function Set-NuGetConfig {
 ```
+
+Save the resulting file on your intranet with download instructions, something like this:
+
+![Download DB Project Tools](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/Install%20DB%20Proj%20Tools.png)
