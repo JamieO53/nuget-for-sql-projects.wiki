@@ -21,14 +21,11 @@ Here `http://localServer:808/NugetServer/nuget` is the URL of the local NuGet se
 
 If the `ApiKey` line is missing then the developer will not be able to push the NuGet packages to the server. The packages will still be created for testing.
 
-The Source URL can be replaced with a share or local URI:
-
+The Source URL can be replaced by a share or local URI:
 ```XML
         <add key="Source" value="\\localServer\nuget"/>
 ```
-
 or
-
 ```XML
         <add key="Source" value="c:\Temp\nuget"/>
 ```
