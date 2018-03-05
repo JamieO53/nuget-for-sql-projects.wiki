@@ -9,7 +9,7 @@ The idea is that the bootstrapping package is customized and placed on the local
 
 An organization can choose to push packages to the local server only from build servers. That is achieved by not including the API password in the developer configuration, and manually setting it on the build servers.
 
-The bootstrapper template is found at `https://github.com/JamieO53/nuget-for-sql-projects/tree/master/NugetDbTools/PackageTools.Builder.Db`. the `NuGetDbToolsInstall.Template.ps1` file needs to be copied as `NuGetDbToolsInstall.ps1` and edited:
+The bootstrapper template is found at `https://github.com/JamieO53/nuget-for-sql-projects/tree/master/NugetDbTools/PackageTools.Builder.Db`. the `NuGetDbToolsInstall.Template.ps1` file needs to be copied as `NuGetDbToolsInstall.ps1.txt` and edited:
 
 ```PowerShell
 param (
