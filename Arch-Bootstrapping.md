@@ -47,4 +47,6 @@ Save the resulting file on your intranet with download instructions, something l
 
 The `.txt` extension was added because the script (.ps1) file download was disallowed by the web server.
 
-The first link is to the [Arch-SQL](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Arch-SQL) page in this wiki.
+The first link is to the [Arch-SQL](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Arch-SQL) page in this wiki. Continue with instructions to execute the script:
+
+![Execute script to install tools](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/Install%20DB%20Proj%20Tools%20exec.png)
