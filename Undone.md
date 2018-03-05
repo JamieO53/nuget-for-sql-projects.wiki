@@ -4,8 +4,7 @@
 
 - Configuration
 
-    A configuration file is needed. This will hold things like the address and key of the local NuGet server.
-    A default version of this file needs to be added to the solution.
+    The application needs to handle a missing API key smoothly: the developer is not allowed to push new NuGet packages to the local NuGet server if the key is not specified.
 
 - Parameterized creation of new SQL projects
 
