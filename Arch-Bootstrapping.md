@@ -44,3 +44,5 @@ function Set-NuGetConfig {
 Save the resulting file on your intranet with download instructions, something like this:
 
 ![Download DB Project Tools](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/Install%20DB%20Proj%20Tools.png)
+
+The `.txt` extension was added because the script (.ps1) file download was disallowed by the web server.
