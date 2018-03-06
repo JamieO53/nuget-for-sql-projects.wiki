@@ -3,11 +3,11 @@
 
 **Creating a new Database Solution**
 
-In this example, we are going to create the `Batch` solution with database `Batching` and a single dependency `BackOfficeStateManager.StateManager`. Our solutions all live in the `C:\Dev` folder.
+In this example, we are going to create the `NewSys` solution with database `NewDB` and a single dependency `DepSys.DepDB`. Our solutions all live in the `C:\Dev` folder.
 
 * Navigate to the _[tools folder](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Database-Solution-Tool)_
-* Copy DbTemplate.xml as Batch.xml
-* Open Batch.xml in an editor
+* Copy DbTemplate.xml as NewSys.xml
+* Open NewSys.xml in an editor
 
 We start with:
 
@@ -15,13 +15,13 @@ We start with:
 <dbSolution>
     <parameters>
         <location>C:\Dev</location>
-        <name>FredSys</name>
+        <name>SampleSolution</name>
     </parameters>
     <databases>
-        <database dbName="Fred"/>
+        <database dbName="SampleDB"/>
     </databases>
     <dependencies>
-        <dependency id="LucySys.Lucy"/>
+        <dependency id="RootSolution.RootDB"/>
     </dependencies>
 </dbSolution>
 ```
@@ -32,24 +32,24 @@ which we change to:
 <dbSolution>
     <parameters>
         <location>C:\Dev</location>
-        <name>Batch</name>
+        <name>NewSys</name>
     </parameters>
     <databases>
-        <database dbName="Batching"/>
+        <database dbName="NewDB"/>
     </databases>
     <dependencies>
-        <dependency id="BackOfficeAudit.Logging"/>
+        <dependency id="DepSys.DepDB"/>
     </dependencies>
 </dbSolution>
 ```
 
-* Save Batch.xml
-* Ensure that `C:Dev\Batch` does not exist. Delete or rename it before proceeding 
+* Save NewSys.xml
+* Ensure that `C:Dev\NewSys` does not exist. Delete or rename it before proceeding 
 * Open a PowerShell console in the _tools folder_ and execute New-CiDbProject 
 
 ```PowerShell
-.\New-CiDbProject.ps1 .\Batch.xml
+.\New-CiDbProject.ps1 .\NewSys.xml
 ```
 
-The new solution is in `C:Dev\Batch`
+The new solution is in `C:Dev\NewSys`
 
