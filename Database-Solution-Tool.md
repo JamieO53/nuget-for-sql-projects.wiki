@@ -10,7 +10,7 @@ A template is provided for a PowerShell script to set up Database Solution. A [s
 * Create a work folder, say `DB Solution Setup` in your Documents folder. I will refer to this as the _tools folder_
 * Change to the _tools folder_, and copy its path
 * Download the setup script to the _tools folder_
-    ![Save the setup script](https://github.com/JamieO53/nuget-for-sql-projects/tree/master/Wiki/Images/NuGet%20DB%20Save%20DB%20Solution%20tool%20install%20script.PNG)
+    ![Save the file](https://raw.githubusercontent.com/JamieO53/nuget-for-sql-projects/master/Wiki/Images/NuGet%20DB%20Save%20DB%20Solution%20tool%20install%20script.PNG)
 * Execute the script
 
 The _tools folder_ should look like this:
