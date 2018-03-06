@@ -53,3 +53,4 @@ which we change to:
 
 The new solution is in `C:Dev\NewSys`
 
+![The new solution folder](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/NuGet%20DB%20solution%20folder.PNG)
