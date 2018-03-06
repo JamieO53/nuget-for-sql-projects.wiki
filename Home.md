@@ -8,7 +8,6 @@ These restrictions are because to the developer's ignorance and because he has b
 
 **Architecture**
 - [Configuration](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Arch-Configuration)
-- [Bootstrapping](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Arch-Bootstrapping)
 - [PowerShell Projects](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Arch-PowerShell)
 - [SQL Solutions](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Arch-SQL)
 
@@ -16,6 +15,7 @@ These restrictions are because to the developer's ignorance and because he has b
 
 This action documentation is intended for application developers using NuGet packaging for their application development. Some customization will be required for the local environment.
 
+- [Bootstrapping](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Arch-Bootstrapping)
 - [Creating new NuGet Database Solutions](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Create-NuGet-DB-Solution)
 
 **System Developer Actions**
