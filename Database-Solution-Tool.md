@@ -3,7 +3,7 @@
 
 **Preparation by System Developer**
 
-A template is provided for a PowerShell script to set up Database Solution. A [script based on the template](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Database-Solution-Tool_Configuration) needs to be put on the Intranet for developers to download.
+A template is provided for a PowerShell script to set up Database Solution. A [script based on the template](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Arch-Bootstrapping) needs to be put on the Intranet for developers to download.
 
 **Installation by Application Developer**
 
