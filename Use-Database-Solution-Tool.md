@@ -5,7 +5,7 @@
 
 In this example, we are going to create the `Batch` solution with database `Batching` and a single dependency `BackOfficeStateManager.StateManager`. Our solutions all live in the `C:\Dev` folder.
 
-* Navigate to the _tools folder_
+* Navigate to the _[tools folder](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Database-Solution-Tool)_
 * Copy DbTemplate.xml as Batch.xml
 * Open Batch.xml in an editor
 
