@@ -14,4 +14,4 @@ A template is provided for a PowerShell script to set up Database Solution. A [s
 * Execute the script
 
 The _tools folder_ should look like this:
-![Tools folder](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/NuGet%20DB%20Setup%20Edit%20Batch.PNG)
+![Tools folder](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/NuGet%20DB%20Installed%20DB%20Solution%20tool%20install%20script.PNG)
