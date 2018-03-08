@@ -2,7 +2,7 @@
 
 ## Things still to be done
 
-- Developer guide
+- Application Developer guide
 
     + Visual Studio project editing
 
