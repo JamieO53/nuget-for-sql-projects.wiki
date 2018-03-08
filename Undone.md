@@ -4,7 +4,15 @@
 
 - Developer guide
 
+    + Visual Studio project editing
 
+    + Database object import
+
+    + Object Validation
+
+    + Data initialization
+
+    + Data validation
 
 - Installer
 
