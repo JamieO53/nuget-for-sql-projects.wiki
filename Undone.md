@@ -2,9 +2,9 @@
 
 ## Things still to be done
 
-- Configuration
+- Developer guide
 
-    The application needs to handle a missing API key smoothly: the developer is not allowed to push new NuGet packages to the local NuGet server if the key is not specified.
+
 
 - Installer
 
