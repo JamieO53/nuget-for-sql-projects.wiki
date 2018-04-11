@@ -18,7 +18,3 @@
 * [NugetDbPacker](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Spec-NugetDbPacker)
 
     Create NuGet packages for VS SQL Server projects
-
-* []()
-
-    
