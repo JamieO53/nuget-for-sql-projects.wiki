@@ -30,6 +30,8 @@ These actions are for the system developer installing and customizing this syste
 **Code specifics**
 - [Solution](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Spec-Solution)
 - [NugetShared](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Spec-NugetShared)
+- [NuGetSharedPacker](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Spec-NuGetSharedPacker)
+- [NugetProjectPacker](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Spec-NugetProjectPacker)
 - [NugetDbPacker](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Spec-NugetDbPacker)
 - [DbSolutionBuilder](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Spec-DbSolutionBuilder)
 - [PowershellBuilder](https://github.com/JamieO53/nuget-for-sql-projects/wiki/Spec-PowershellBuilder)
