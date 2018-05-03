@@ -32,3 +32,14 @@
 * Click on **Compare**
 
 ![Click on Compare](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/ScriptDbClickCompare.png)
+
+* Confirm the selection
+
+![Click on Compare](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/ScriptDbConfirmSelection.png)
+
+* Click on **Update** to create the SQL scripts
+
+![Click on Compare](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/ScriptDbUpdate.png)
+
+
+
