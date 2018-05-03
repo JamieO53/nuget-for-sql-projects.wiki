@@ -13,7 +13,7 @@
 
 * Click on the Select source dropdown, then on **Select source...**![Select source...](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/ScriptDbSelectSource.png)
 
-* Click on **Select Connection...**![Select Connection...](https://github.com/JamieO53/nuget-for-sql-projects/tree/master/Wiki/Images/ScriptDbSelectConnection.png)
+* Click on **Select Connection...**![Select Connection...](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/ScriptDbSelectConnection.png)
 
 * Click on the connection if it is listed, otherwise on **Browse**:![Browse Connection](https://github.com/JamieO53/nuget-for-sql-projects/tree/master/Wiki/Images/ScriptDbBrowseConnection.png)
 
@@ -21,4 +21,4 @@
 
 * Click on **OK**
 
-* Click on **Compare**![Click on Compare](https://github.com/JamieO53/nuget-for-sql-projects/tree/master/Wiki/Images/ScriptDbClickCompare.png)
+* Click on **Compare**![Click on Compare](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/ScriptDbClickCompare.png)
