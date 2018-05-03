@@ -39,7 +39,5 @@
 
 * Click on **Update** to create the SQL scripts
 
-![Click on Compare](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/ScriptDbUpdate.png)
-
-
+![Click on Update](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/ScriptDbUpdate.PNG)
 
