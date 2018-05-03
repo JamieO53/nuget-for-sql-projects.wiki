@@ -7,9 +7,10 @@
 
 * Right--click on the DB project then on **Schema Compare...**
 
-    **Do not use Import:** this will import all objects from the dependencies. **Schema Compare** scripts objects that are not in any of the dependencies.![Schema Compare](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/ScriptDbSchemaCompare.PNG)
-
-* Exchange the source and target![Exchange source and target](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/ScriptDbExchangeSourceTarget.PNG)
+    **Do not use Import:** this will import all objects from the dependencies. **Schema Compare** scripts objects that are not in any of the dependencies.
+![Schema Compare](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/ScriptDbSchemaCompare.PNG)
+* Exchange the source and target
+![Exchange source and target](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/ScriptDbExchangeSourceTarget.PNG)
 
 * Click on the Select source dropdown, then on **Select source...**![Select source...](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/ScriptDbSelectSource.png)
 
