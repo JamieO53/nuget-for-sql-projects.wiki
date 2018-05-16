@@ -27,6 +27,10 @@
 
     If your company's policy does not allow this, you will need to sign the executable scripts yourself.
 
+- Pester
+
+    Windows comes with Pester 3.4.0 or older installed. To install the latest version check [here](https://github.com/pester/Pester/wiki/Installation-and-Update).
+
 - GitHub
     + Git
         Install [Git for Windows](https://git-scm.com/download/win)
