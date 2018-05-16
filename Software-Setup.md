@@ -34,3 +34,7 @@
         Install [GitHub desktop](https://desktop.github.com/)
     + TortoiseGit
         Install [TortoiseGit](https://tortoisegit.org/download/)
+
+- Unit Testing
+    + [NUnit HTML Report Generator](https://github.com/JatechUK/NUnit-HTML-Report-Generator)
+        Clone this project and after building it, add the location of NUnitHTMLReportGenerator.exe to the system path.
