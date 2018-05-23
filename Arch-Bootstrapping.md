@@ -17,6 +17,7 @@ param (
 )
 $nugetSource = '<<<<URI of local NuGet server>>>>'
 $nugetApiKey = '<<<<ApiKey of local NuGet server>>>>'
+$nugetPushSource = '<<<<URI of local NuGet server for pushed packages (optional)>>>>'
 $defaultLocation = '<<<<Default solution location on developer PC>>>>'
 $sampleSolutionName = '<<<<An example solution name>>>>'
 $sampleDatabaseName = '<<<<An example database name>>>>'
@@ -40,6 +41,12 @@ $sampleDependencyId = 'RootSolution.RootDB'
 
 function Set-NuGetConfig {
 ```
+
+The $nugetSource and $nugetPushSource values are taken from the default page of the local NuGet server:
+
+![NuGet private repository](https://github.com/JamieO53/nuget-for-sql-projects/blob/master/Wiki/Images/NuGet-Private-Repository.png)
+
+The $nugetPushSource URL is optional as the $nugetPush URL will work by default.
 
 Save the resulting file on your intranet with download instructions, something like this:
 
