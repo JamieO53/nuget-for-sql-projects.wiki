@@ -33,6 +33,7 @@ param (
     [string]$path='.'
 )
 $nugetSource = 'http://localNuget:808/NugetServer/nuget'
+$nugetSource = 'http://localNuget:808/NugetServer/api/v2/package'
 $nugetApiKey = 'tOPsECRET'
 $defaultLocation = 'C:\Dev'
 $sampleSolutionName = 'SampleSolution'
