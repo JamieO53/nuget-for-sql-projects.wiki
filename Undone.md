@@ -2,6 +2,12 @@
 
 ## Things still to be done
 
+- Architecture - subordinate to _SQL Solutions_
+
+    + Add a topic for database project structure
+
+    + Add a topic for the Pkg project
+
 - Application Developer guide
 
     + Visual Studio project editing
