@@ -31,6 +31,8 @@
 
     Windows comes with Pester 3.4.0 or older installed. To install the latest version check [here](https://github.com/pester/Pester/wiki/Installation-and-Update).
 
+    All versions of Pester can be uninstalled with [this script](https://gist.github.com/nohwnd/5c07fe62c861ee563f69c9ee1f7c9688)
+
 - GitHub
     + Git
         Install [Git for Windows](https://git-scm.com/download/win)
