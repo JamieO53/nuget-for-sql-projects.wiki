@@ -17,6 +17,7 @@ param (
 )
 $nugetSource = '<<<<URI of local NuGet server>>>>'
 $nugetApiKey = '<<<<ApiKey of local NuGet server>>>>'
+$contentFolder = '<<<<Subfolder in solution and projects with content to be included in the NuGet package>>>>'
 $nugetPushSource = '<<<<URI of local NuGet server for pushed packages (optional)>>>>'
 $defaultLocation = '<<<<Default solution location on developer PC>>>>'
 $sampleSolutionName = '<<<<An example solution name>>>>'
