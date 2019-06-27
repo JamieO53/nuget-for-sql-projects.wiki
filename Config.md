@@ -4,6 +4,7 @@
 
 - Local NuGet server
     + URL
+    + ContentFolder
     + APIKey
 - The PowerShell tools in this project NuGet server
 - The location of the NuGet SQL project template
